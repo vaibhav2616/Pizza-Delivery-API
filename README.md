@@ -1,6 +1,14 @@
 # 🍕 Vesuvio Hearth Neapolitan Pizza Delivery & Kitchen Dispatch Platform
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)](https://pizza-delivery-api-production.up.railway.app)
+[![Kitchen KDS](https://img.shields.io/badge/Kitchen%20KDS-%2Fkitchen-dc2626?style=for-the-badge)](https://pizza-delivery-api-production.up.railway.app/kitchen)
+[![API Docs](https://img.shields.io/badge/API%20Docs-Swagger%20UI-16a34a?style=for-the-badge&logo=fastapi&logoColor=white)](https://pizza-delivery-api-production.up.railway.app/docs)
+
 A production-grade, highly responsive, full-stack Pizza Delivery and Kitchen Dispatch platform built with **FastAPI**, **SQLAlchemy 2.0**, **Pydantic**, **JWT Authentication (RBAC)**, and an appetizing **"Edible UI" Single Page Application (SPA)** frontend in Indian Rupees (INR ₹).
+
+> 🌐 **Live Storefront**: https://pizza-delivery-api-production.up.railway.app  
+> 👨‍🍳 **Kitchen Dispatch Center (KDS)**: https://pizza-delivery-api-production.up.railway.app/kitchen  
+> 📘 **Interactive API Docs**: https://pizza-delivery-api-production.up.railway.app/docs
 
 ![Vesuvio Hearth Product Showcase](/static/cascading_stack_showcase.png)
 
